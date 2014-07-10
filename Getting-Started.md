@@ -11,6 +11,6 @@ This should get you set up and ready. The next step is to submit your Broadbean 
 
 The plugin creates an end point for Broadbean to submit the jobs to. The end point is as follow:
 
-http://domain.com/?wpbb-broadbean
+`http://domain.com/?wpbb-broadbean`
 
 Obviously replacing appropriately with your domain. This should be the address to give to Broadbean as to where they post their data to.
