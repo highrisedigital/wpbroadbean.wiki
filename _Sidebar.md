@@ -1,3 +1,3 @@
-Wiki Pages
+**Wiki Pages**
 
 * [A Page Link](#)
