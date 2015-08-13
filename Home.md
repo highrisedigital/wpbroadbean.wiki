@@ -15,5 +15,3 @@ It creates the following:
 * Custom post type for applications
 
 The plugin also integrates candidates applying for jobs on your WordPress site too. This is done by an embedded application form and entries are all tracked through the Broadbean Aplitrak system.
-
-Use the other Wiki pages for information on how to get started.
