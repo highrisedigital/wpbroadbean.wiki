@@ -49,7 +49,7 @@ function wpbb_add_new_field( $fields ) {
 		'cols'		=> 12,
 
 		// show or hide the field from being outputted on the job permalink template
-		'show_on_frontend'=> false
+		'show_on_fronted' => false
 	)
 
 	/* return the modified fields array */
