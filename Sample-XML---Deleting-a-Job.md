@@ -2,7 +2,7 @@ Jobs can be deleted from within Broadbean rather than having to login to WordPre
 
 The sample XML below is how you would delete a job. The job with the given job reference is deleted.
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <job>
 	
