@@ -28,28 +28,28 @@ function wpbb_add_new_field( $fields ) {
 	$fields[ 'job_role' ] = array(
 
 		// label shown in the WordPres admin
-		'name'				=> 'Job Role',
+		'name'		=> 'Job Role',
 
 		// this is the meta key - best prefixed with _wpbb_ to be consistent
-		'id'				=> '_wpbb_job_role',
+		'id'		=> '_wpbb_job_role',
 
 		// this is the XML field for this job field which broadbean will send the value in
-		'bb_field'			=> 'job_role',
+		'bb_field'	=> 'job_role',
 
 		// description to show in the admin near the label and input
-		'desc'				=> 'Outline the may role of this job.',
+		'desc'		=> 'Outline the may role of this job.',
 
 		// the type of input this show be in the admin e.g. text, select, textarea
-		'type'				=> 'textarea',
+		'type'		=> 'textarea',
 
 		// whether you can edit the field in the post edit screen - true means you can't
-		'readonly'			=> false,
+		'readonly'	=> false,
 
 		// layout columns on a 12 column grid
-		'cols'				=> 12,
+		'cols'		=> 12,
 
 		// show or hide the field from being outputted on the job permalink template
-		'show_on_frontend'	=> false
+		'show_on_frontend'=> false
 	)
 
 	/* return the modified fields array */
