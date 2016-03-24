@@ -17,7 +17,7 @@ function wpbb_wpbb_register_salary_taxonomy( $taxonomies ) {
 
 	$taxonomies[ 'job_salary' ] = array(
 		'taxonomy_name'		=> 'wpbb_job_salary',
-		'bb_field'		=> 'job_salary',
+		'bb_field'		=> 'job_salary', // this is the XML field to send data for this taxonomy
 		'plural'		=> 'Job Salaries',
 		'singular'		=> 'Job Salary',
 		'slug'			=> 'job-salary',
@@ -33,3 +33,5 @@ function wpbb_wpbb_register_salary_taxonomy( $taxonomies ) {
 
 add_filter( 'wpbb_registered_taxonomies', 'wpbb_wpbb_register_salary_taxonomy' );
 ```
+
+Registering the taxonomy this way will ensure that it is registered with WordPress as well as registered its XML field (`bb_field`) to send the data from Broadbean
