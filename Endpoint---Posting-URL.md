@@ -1,6 +1,8 @@
 The plugin provides and endpoint for Broadbean to post their data too. The plugins endpoint is located at the following URL:
 
-`https://domain.com/?wpbb=broadbean`
+```
+https://domain.com/?wpbb=broadbean
+```
 
 Of course you will need to replace `domain.com` with your actual domain!
 
