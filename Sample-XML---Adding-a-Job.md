@@ -2,7 +2,7 @@ Broadbean will require you to provide them with a sample XML file which they can
 
 Below is a sample XML file for adding a job.
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <job>
 	
