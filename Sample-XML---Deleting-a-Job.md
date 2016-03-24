@@ -7,8 +7,8 @@ The sample XML below is how you would delete a job. The job with the given job r
 <job>
 	
     <command>delete</command>
-    <username>davisnolan</username>
-    <password>b39Ksev2uGEuP8KL3BVyEhRNNC8WeBLGhj7EfYYMh7bv72ZhFp</password>
+    <username>username</username>
+    <password>password</password>
      
     <!--
 	the reference of the job to delete 
