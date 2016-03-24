@@ -34,19 +34,19 @@ function wpbb_add_new_field( $fields ) {
 		'id'				=> '_wpbb_job_role',
 
 		// this is the XML field for this job field which broadbean will send the value in
-		'bb_field'			=> 'application_email',
+		'bb_field'			=> 'job_role',
 
 		// description to show in the admin near the label and input
-		'desc'				=> 'This is the tracking email used to track applications for this job.',
+		'desc'				=> 'Outline the may role of this job.',
 
 		// the type of input this show be in the admin e.g. text, select, textarea
-		'type'				=> 'text',
+		'type'				=> 'textarea',
 
 		// whether you can edit the field in the post edit screen - true means you can't
-		'readonly'			=> true,
+		'readonly'			=> false,
 
 		// layout columns on a 12 column grid
-		'cols'				=> 6,
+		'cols'				=> 12,
 
 		// show or hide the field from being outputted on the job permalink template
 		'show_on_frontend'	=> false
