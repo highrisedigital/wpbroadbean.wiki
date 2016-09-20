@@ -20,6 +20,7 @@ Below is a sample XML file for adding a job.
 	but no script or style tags should be allowed.    
 	-->
     <job_description><![CDATA[This is the description of the job which can contain some <strong>HTML</strong> such as:<ul><li>A list item</li><li>Another list item</li></ul>]]></job_description>
+    <short_description>The job short description. This is the post excerpt.</short_description>
     
     <!--
 	All of these nodes for job type, location, industry and skills
