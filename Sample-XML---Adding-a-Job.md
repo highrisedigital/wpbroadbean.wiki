@@ -1,4 +1,4 @@
-Broadbean will require you to provide them with a sample XML file which they can use to build the feed from Broadbean to WordPress. This is essentially how they will send the data to your WordPress website.
+Broadbean will require you to provide them with a sample XML file which they can use to build the feed from Broadbean to WordPress. This is essentially how they will send the data to your WordPress website. This is also the same format used for editing a job. WordPress uses the Job Reference in order to find a job with the same reference. If it finds a job with the reference of the job sent, it updates that job rather than creating a new one.
 
 Below is a sample XML file for adding a job.
 
