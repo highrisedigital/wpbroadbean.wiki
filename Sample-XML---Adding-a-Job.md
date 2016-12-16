@@ -67,13 +67,13 @@ Below is a sample XML file for adding a job.
 	This should be a select choice of either
 	day, week, month or year (sent lowercase)
 	-->
-    <salary_per>year</salary_per>
+    <salary_per>annum</salary_per>
     
     <!--
 	This should be a select choice of either
-	gbp or eur (sent lowercase)
+	GBP or EUR (sent uppercase)
 	-->
-    <salary_currency>gbp</salary_currency>
+    <salary_currency>GBP</salary_currency>
     
     <!--
 	Salary should be a standard text field to
