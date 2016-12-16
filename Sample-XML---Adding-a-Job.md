@@ -65,7 +65,7 @@ Below is a sample XML file for adding a job.
     
     <!--
 	This should be a select choice of either
-	day, week, month or year (sent lowercase)
+	day, week, month or annum (sent lowercase)
 	-->
     <salary_per>annum</salary_per>
     
