@@ -1,0 +1,7 @@
+Follow the guide below in order to get your WordPress site setup with Broadbean job posting. Once completed, you will have a new destination site in Broadbean (a job board to choose from) which will be your WordPress site. Selecting this when writing a job will means the job gets posted to this site.
+
+1. Install the WP Broadbean plugin via the admin interface in WordPress. Search for "wpbroadbean" and then install and activate.
+2. Create a new WordPress page to use for the job application form.
+3. Setup the plugin by visiting the settings page in the WordPress admin at `WP Broadbean > Settings`. Here add a username and password (you are setting these here and they are not the same as your Broadbean login details). Select the job application page just created as the page to use for applications.
+4. Theme setup - as the plugin uses custom post types your theme is likely not to have specific templates for outputting jobs. By default it will use `archive.php` for the job listings page (exists at `/jobs/`) and `single.php` for the single job listings pages. If you want to customise these you should add these in (to a child theme is probably best).
+5. Contact Broadbean about getting them to build your feed. You will need the Sample XML files for [Add](https://github.com/highrisedigital/wpbroadbean/wiki/Sample-XML---Adding-a-Job) and [Delete](https://github.com/highrisedigital/wpbroadbean/wiki/Sample-XML---Deleting-a-Job) provided in the Wiki.
