@@ -8,6 +8,7 @@ The plugin ships with jobs having the default fields (meta data) which Broadbean
 * Contact email address (`_wpbb_job_contact_email`) - this can be used to provide a contact email address for a person or consultant associated with the job
 * Contact Tel (`_wpbb_job_contact_tel`) - as above but for a contact telephone number
 * Contact URL (`_wpbb_job_contact_url`) - as above for this time a specific URL or link for a person
+* Contact Name (`_wpbb_job_contact_name` ) - as above for the name of the person sending this job
 * Application tracking email (`_wpbb_job_broadbean_application_email`) - this is the email address, unique to each job used for tracking applications (sent from Broadbean and auto-generated for you)
 * Job reference (`_wpbb_job_reference `) - a unique reference for the job
 * Days to advertise (`_wpbb_job_days_to_advertise`) - number of days your job should be advertised for. After this number of days the job is removed/hidden from the site
