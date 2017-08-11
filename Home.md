@@ -26,7 +26,7 @@ Therefore to get you started you need to tell Broadbean your sites posting URL a
 * [Sample Add XML](https://github.com/highrisedigital/wpbroadbean/wiki/Sample-XML---Adding-a-Job)
 * [Sample Delete XML](https://github.com/highrisedigital/wpbroadbean/wiki/Sample-XML---Deleting-a-Job)
 
-Should you require some assistance with this, [Highrise Digital](https://highrise.digital) can provided a Managed Integration for you. For this we handle communication with the Broadbean integrations team and will get you up and running quickly. Prices start from £750.
+Should you require some assistance with this, [Highrise Digital](https://highrise.digital) can provided a Managed Integration for you. For this we handle communication with the Broadbean integrations team and will get you up and running quickly.
 
 ## What does this plugin not do?
 
