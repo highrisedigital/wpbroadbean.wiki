@@ -2,6 +2,8 @@ WP Broadbean is a WordPress plugin which integrates [Broadbean job posting and d
 
 Put simply, jobs you post and manage through Broadbean can be posted to your WordPress site as well as other job boards, meaning you only post them once. If you are a recruitment agency, company or individual using Broadbean, then taking advantage of this plugin could save you a lot of time and make managing jobs and applications much simpler.
 
+> This Wiki provides documentation for version 3.0 of the plugin only.
+
 ## What Does this Plugin do?
 
 The plugin provides a posting URL which Broadbean can post jobs to. The WP Broadbean plugin processes each job, creating job posts to display on your own WordPress site.
